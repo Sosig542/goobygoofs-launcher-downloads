@@ -9,6 +9,16 @@
       "repository": "Sosig542/midnight-express-downloads",
       "file": "MidnightExpress-{version}.zip",
       "program": "MidnightExpress.exe"
+    },
+    {
+      "id": "the-last-guest",
+      "name": "The Last Guest",
+      "tagline": "A murder mystery in a snowed-in clay hotel. One clue is a lie. (Alpha)",
+      "players": "4 to 8 players",
+      "repository": "Sosig542/the-last-guest-downloads",
+      "file": "TheLastGuest-{version}.zip",
+      "program": "TheLastGuest.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/cover.png"
     }
   ]
 }
