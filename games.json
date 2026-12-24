@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "midnight-express",
+      "name": "Midnight Express",
+      "tagline": "Hide in the crowd on a night train. One of you is the conductor.",
+      "players": "2 to 8 players",
+      "repository": "Sosig542/midnight-express-downloads",
+      "file": "MidnightExpress-{version}.zip",
+      "program": "MidnightExpress.exe"
+    }
+  ]
+}
