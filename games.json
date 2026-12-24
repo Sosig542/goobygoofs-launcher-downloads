@@ -32,6 +32,17 @@
       "file": "LostLuggage-{version}.zip",
       "program": "LostLuggage.exe",
       "cover": "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/cover.png"
+    },
+    {
+      "id": "dont-wake-grandma",
+      "name": "Don't Wake Grandma",
+      "tagline": "Steal snacks at night with your friends. Then blame your friends.",
+      "stage": "Beta",
+      "players": "1 to 4 players",
+      "repository": "Sosig542/dont-wake-grandma-downloads",
+      "file": "DontWakeGrandma-{version}.zip",
+      "program": "DontWakeGrandma.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/cover.png"
     }
   ]
 }
