@@ -5,6 +5,7 @@
       "id": "midnight-express",
       "name": "Midnight Express",
       "tagline": "Hide in the crowd on a night train. One of you is the conductor.",
+      "stage": "V1",
       "players": "2 to 8 players",
       "repository": "Sosig542/midnight-express-downloads",
       "file": "MidnightExpress-{version}.zip",
@@ -13,12 +14,24 @@
     {
       "id": "the-last-guest",
       "name": "The Last Guest",
-      "tagline": "A murder mystery in a snowed-in clay hotel. One clue is a lie. (Alpha)",
+      "tagline": "A murder mystery in a snowed-in clay hotel. One clue is a lie.",
+      "stage": "Beta",
       "players": "4 to 8 players",
       "repository": "Sosig542/the-last-guest-downloads",
       "file": "TheLastGuest-{version}.zip",
       "program": "TheLastGuest.exe",
       "cover": "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/cover.png"
+    },
+    {
+      "id": "lost-luggage",
+      "name": "Lost Luggage",
+      "tagline": "Night shift at an airport where the suitcases bite. The Owner hates idle hands.",
+      "stage": "Beta",
+      "players": "1 to 6 players",
+      "repository": "Sosig542/lost-luggage-downloads",
+      "file": "LostLuggage-{version}.zip",
+      "program": "LostLuggage.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/cover.png"
     }
   ]
 }
