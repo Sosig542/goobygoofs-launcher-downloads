@@ -70,11 +70,13 @@
         "Suitcases come out of the wall. Read the label, then carry or throw each one to the right gate.",
         "Some of them are alive. The red one bites, the yellow one runs away, and the dark one only moves when nobody looks.",
         "Twice a night the lights go out and the Owner visits. Whoever has empty hands gets packed into a suitcase.",
-        "Open your friend's suitcase in time, or they are lost for the rest of the shift."
+        "Open your friend's suitcase in time, or they are lost for the rest of the shift.",
+        "Ten levels, each harder than the last. Spend your coins in the staff shop on faster shoes, stronger arms and more."
       ],
       "facts": [
         ["One shift", "4 minutes"],
         ["Friends or enemies?", "Friends, all together"],
+        ["Levels", "Ten, and then Overtime"],
         ["Scary?", "Yes. You can switch the jumpscare off"],
         ["You play with", "Keyboard and mouse"]
       ],
