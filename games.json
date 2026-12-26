@@ -113,6 +113,34 @@
         "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/media/2.jpg",
         "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/media/3.jpg"
       ]
+    },
+    {
+      "id": "baba-chase",
+      "name": "Baba Chase",
+      "tagline": "One runs with the gold cup. Everybody else wants to catch him.",
+      "stage": "Beta",
+      "players": "1 to 6 players",
+      "repository": "Sosig542/baba-chase-downloads",
+      "file": "BabaChase-{version}.zip",
+      "program": "BabaChase.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/baba-chase-downloads/main/cover.png",
+      "about": [
+        "A wheel picks the runner. He is always a little faster, so one catcher alone never gets him: close him in together.",
+        "The runner sees everybody on a map. The catchers only see how many metres away he is, so talk!",
+        "Dive to catch. Miss, and you lie on the floor for a second.",
+        "Four worlds around one tower: race down the slides, slip on the ice, hide in tall grass and stay out of the lava."
+      ],
+      "facts": [
+        ["One chase", "2 and a half minutes"],
+        ["Friends or enemies?", "All against one, and everybody gets a turn"],
+        ["Alone?", "Computer players join in"],
+        ["You play with", "Keyboard and mouse"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/baba-chase-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/baba-chase-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/baba-chase-downloads/main/media/3.jpg"
+      ]
     }
   ]
 }
