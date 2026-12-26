@@ -9,7 +9,24 @@
       "players": "2 to 8 players",
       "repository": "Sosig542/midnight-express-downloads",
       "file": "MidnightExpress-{version}.zip",
-      "program": "MidnightExpress.exe"
+      "program": "MidnightExpress.exe",
+      "about": [
+        "One of you is the conductor. Everybody else hides among 24 passengers who look and walk just like them.",
+        "Hiding? Do your secret sabotages one by one, then blend in again. Finish every list and the saboteurs win.",
+        "Conductor? Watch who behaves strangely, arrest them and lock them up. Hold out until the train arrives.",
+        "Arrest the wrong person and there is a loud scene. Do it too often and all your prisoners escape in new clothes."
+      ],
+      "facts": [
+        ["One round", "About 4 minutes"],
+        ["Friends or enemies?", "One or two against the rest"],
+        ["Scary?", "No, but very tense"],
+        ["You play with", "Keyboard and mouse"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/midnight-express-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/midnight-express-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/midnight-express-downloads/main/media/3.jpg"
+      ]
     },
     {
       "id": "the-last-guest",
@@ -20,7 +37,24 @@
       "repository": "Sosig542/the-last-guest-downloads",
       "file": "TheLastGuest-{version}.zip",
       "program": "TheLastGuest.exe",
-      "cover": "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/cover.png"
+      "cover": "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/cover.png",
+      "about": [
+        "A snowstorm, an old hotel, and one of the guests is the killer. Nobody knows who.",
+        "Guests do chores and look for clues: a muddy boot print, a thread from a glove, a lost button.",
+        "Then you meet, see who fits the clues, argue and vote. But the killer may have swapped one clue for a lie.",
+        "Lock up the killer or finish all chores, and the guests win. The killer wins when only one other guest is left."
+      ],
+      "facts": [
+        ["One game", "About 10 minutes"],
+        ["Friends or enemies?", "Friends, except one killer"],
+        ["Scary?", "A little, and mostly silly"],
+        ["You play with", "Keyboard and mouse"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/the-last-guest-downloads/main/media/3.jpg"
+      ]
     },
     {
       "id": "lost-luggage",
@@ -31,7 +65,24 @@
       "repository": "Sosig542/lost-luggage-downloads",
       "file": "LostLuggage-{version}.zip",
       "program": "LostLuggage.exe",
-      "cover": "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/cover.png"
+      "cover": "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/cover.png",
+      "about": [
+        "Suitcases come out of the wall. Read the label, then carry or throw each one to the right gate.",
+        "Some of them are alive. The red one bites, the yellow one runs away, and the dark one only moves when nobody looks.",
+        "Twice a night the lights go out and the Owner visits. Whoever has empty hands gets packed into a suitcase.",
+        "Open your friend's suitcase in time, or they are lost for the rest of the shift."
+      ],
+      "facts": [
+        ["One shift", "4 minutes"],
+        ["Friends or enemies?", "Friends, all together"],
+        ["Scary?", "Yes. You can switch the jumpscare off"],
+        ["You play with", "Keyboard and mouse"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/lost-luggage-downloads/main/media/3.jpg"
+      ]
     },
     {
       "id": "dont-wake-grandma",
@@ -42,7 +93,24 @@
       "repository": "Sosig542/dont-wake-grandma-downloads",
       "file": "DontWakeGrandma-{version}.zip",
       "program": "DontWakeGrandma.exe",
-      "cover": "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/cover.png"
+      "cover": "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/cover.png",
+      "about": [
+        "Sneak to the kitchen, grab snacks and bring them up to your room before 02:00.",
+        "Everything makes noise: running, creaky floorboards, and snacks that fall because your pile was too high.",
+        "Too loud? BRAISHENNNN!!!!! Grandma comes looking. Hide, or lie down and pretend to sleep.",
+        "Play together, or in versus with a room each, where the most snacks win. Pushing friends is allowed."
+      ],
+      "facts": [
+        ["One night", "About 5 minutes"],
+        ["Friends or enemies?", "You choose"],
+        ["Scary?", "Only Grandma"],
+        ["You play with", "Keyboard and mouse"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/dont-wake-grandma-downloads/main/media/3.jpg"
+      ]
     }
   ]
 }
