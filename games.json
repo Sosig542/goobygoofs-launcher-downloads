@@ -141,6 +141,35 @@
         "https://raw.githubusercontent.com/Sosig542/baba-chase-downloads/main/media/2.jpg",
         "https://raw.githubusercontent.com/Sosig542/baba-chase-downloads/main/media/3.jpg"
       ]
+    },
+    {
+      "id": "that-bush-moved",
+      "name": "That Bush Moved",
+      "tagline": "Snipers dressed as grass. Hide, spot your friends, and do not move.",
+      "stage": "Beta",
+      "players": "2 to 8 players",
+      "repository": "Sosig542/that-bush-moved-downloads",
+      "file": "ThatBushMoved-{version}.zip",
+      "program": "ThatBushMoved.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/that-bush-moved-downloads/main/cover.png",
+      "about": [
+        "Everybody gets a rifle and a suit. Put on the plants around you, find a good spot and lie down.",
+        "Then the hunt starts. Look for the bush that is not a bush, and watch the wind before you shoot.",
+        "Every shot can give you away. Moving does too.",
+        "The circle closes in, so nobody can hide forever. The last one standing wins the round."
+      ],
+      "facts": [
+        ["One round", "Up to 8 minutes"],
+        ["Friends or enemies?", "Everybody for themselves"],
+        ["Alone?", "Practise against five hidden snipers"],
+        ["Weather", "Sun or rain"],
+        ["You play with", "Keyboard and mouse, or a controller"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/that-bush-moved-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/that-bush-moved-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/that-bush-moved-downloads/main/media/3.jpg"
+      ]
     }
   ]
 }
