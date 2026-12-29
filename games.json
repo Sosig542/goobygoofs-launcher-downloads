@@ -170,6 +170,50 @@
         "https://raw.githubusercontent.com/Sosig542/that-bush-moved-downloads/main/media/2.jpg",
         "https://raw.githubusercontent.com/Sosig542/that-bush-moved-downloads/main/media/3.jpg"
       ]
+    },
+    {
+      "id": "rooftop-run",
+      "name": "Rooftop Run",
+      "tagline": "A parkour race over neon rooftops. Run, jump, and kick your friends off.",
+      "stage": "Beta",
+      "players": "1 to 8 players",
+      "repository": "Sosig542/rooftop-run-downloads",
+      "file": "RooftopRun-{version}.zip",
+      "program": "RooftopRun.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/rooftop-run-downloads/main/cover.jpg",
+      "about": [
+        "Everybody starts on the same rooftop, and the first one at the finish wins. It is all in first person.",
+        "Vault, slide, swing from bars and run along glowing walls. Linking moves makes you faster.",
+        "Somebody in your way? Punch them, shove them, or jump and kick.",
+        "Every race is on a new course, so nobody knows the way."
+      ],
+      "facts": [
+        [
+          "One race",
+          "About a minute"
+        ],
+        [
+          "Courses",
+          "9,999, and a friend can race yours by its number"
+        ],
+        [
+          "Friends or enemies?",
+          "Everybody for themselves"
+        ],
+        [
+          "Alone?",
+          "Race the ghost of your best run"
+        ],
+        [
+          "You play with",
+          "Keyboard and mouse, or a controller"
+        ]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/rooftop-run-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/rooftop-run-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/rooftop-run-downloads/main/media/3.jpg"
+      ]
     }
   ]
 }
