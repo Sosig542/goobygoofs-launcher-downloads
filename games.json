@@ -214,6 +214,50 @@
         "https://raw.githubusercontent.com/Sosig542/rooftop-run-downloads/main/media/2.jpg",
         "https://raw.githubusercontent.com/Sosig542/rooftop-run-downloads/main/media/3.jpg"
       ]
+    },
+    {
+      "id": "sunset-rally",
+      "name": "Sunset Rally",
+      "tagline": "Samurai on a temple court. Send back the spirit ball, or draw your katana and duel.",
+      "stage": "Beta",
+      "players": "1 to 8 players",
+      "repository": "Sosig542/sunset-rally-downloads",
+      "file": "SunsetRally-{version}.zip",
+      "program": "SunsetRally.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/sunset-rally-downloads/main/cover.jpg",
+      "about": [
+        "Two games on one court. The last samurai standing wins the round, and three rounds win the match.",
+        "Spirit ball: it flies at one of you and gets faster with every hit. Swing at the right moment, or you are out.",
+        "Bend the ball around somebody, catch it on your blade, or fake a throw so they swing too soon.",
+        "Katana fight: a cut comes from the right, the left or above. Hold your blade on that side to stop it, or parry at the last moment."
+      ],
+      "facts": [
+        [
+          "One match",
+          "About 3 to 6 minutes"
+        ],
+        [
+          "Fighters",
+          "6 samurai, each with their own armour or robe"
+        ],
+        [
+          "Friends or enemies?",
+          "Everybody for themselves"
+        ],
+        [
+          "Alone?",
+          "Fight 1 to 7 computer players, in three strengths"
+        ],
+        [
+          "You play with",
+          "Keyboard and mouse, or a controller"
+        ]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/sunset-rally-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/sunset-rally-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/sunset-rally-downloads/main/media/3.jpg"
+      ]
     }
   ]
 }
