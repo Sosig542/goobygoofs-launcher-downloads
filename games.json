@@ -3,6 +3,7 @@
   "games": [
     {
       "id": "midnight-express",
+      "colors": ["#74202d", "#4a121f", "#f2b04e"],
       "name": "Midnight Express",
       "tagline": "Hide in the crowd on a night train. One of you is the conductor.",
       "stage": "V1",
@@ -30,6 +31,7 @@
     },
     {
       "id": "the-last-guest",
+      "colors": ["#1f4a41", "#12312c", "#ffc861"],
       "name": "The Last Guest",
       "tagline": "A murder mystery in a snowed-in clay hotel. One clue is a lie.",
       "stage": "Beta",
@@ -58,6 +60,7 @@
     },
     {
       "id": "lost-luggage",
+      "colors": ["#1d5566", "#103543", "#ffa681"],
       "name": "Lost Luggage",
       "tagline": "Night shift at an airport where the suitcases bite. The Owner hates idle hands.",
       "stage": "Beta",
@@ -88,6 +91,7 @@
     },
     {
       "id": "dont-wake-grandma",
+      "colors": ["#50348c", "#33205f", "#ffd23f"],
       "name": "Don't Wake Grandma",
       "tagline": "Steal snacks at night with your friends. Then blame your friends.",
       "stage": "Beta",
@@ -116,6 +120,7 @@
     },
     {
       "id": "baba-chase",
+      "colors": ["#1f5fc4", "#0f3a86", "#ffd12f"],
       "name": "Baba Chase",
       "tagline": "One runs with the gold cup. Everybody else wants to catch him.",
       "stage": "Beta",
@@ -144,6 +149,7 @@
     },
     {
       "id": "that-bush-moved",
+      "colors": ["#3d5230", "#26351e", "#d3e08a"],
       "name": "That Bush Moved",
       "tagline": "Snipers dressed as grass. Hide, spot your friends, and do not move.",
       "stage": "Beta",
@@ -162,7 +168,7 @@
         ["One round", "Up to 8 minutes"],
         ["Friends or enemies?", "Everybody for themselves"],
         ["Alone?", "Practise against five hidden snipers"],
-        ["Weather", "Sun or rain"],
+        ["Weather", "Sun, rain, mist or snow"],
         ["You play with", "Keyboard and mouse, or a controller"]
       ],
       "shots": [
@@ -173,6 +179,7 @@
     },
     {
       "id": "rooftop-run",
+      "colors": ["#5b2370", "#2c1244", "#ff7ac0"],
       "name": "Rooftop Run",
       "tagline": "A parkour race over neon rooftops. Run, jump, and kick your friends off.",
       "stage": "Beta",
@@ -217,6 +224,7 @@
     },
     {
       "id": "sunset-rally",
+      "colors": ["#8a2f52", "#4b1636", "#ffc14d"],
       "name": "Sunset Rally",
       "tagline": "Samurai on a temple court. Send back the spirit ball, or draw your katana and duel.",
       "stage": "Beta",
