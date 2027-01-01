@@ -266,6 +266,36 @@
         "https://raw.githubusercontent.com/Sosig542/sunset-rally-downloads/main/media/2.jpg",
         "https://raw.githubusercontent.com/Sosig542/sunset-rally-downloads/main/media/3.jpg"
       ]
+    },
+    {
+      "id": "live-wire",
+      "colors": ["#2b3b5a", "#151f35", "#ffb54a"],
+      "name": "Live Wire",
+      "tagline": "Little robots in a dark power station. Hold hands: you are the wire.",
+      "stage": "Beta",
+      "players": "1 to 8 players",
+      "repository": "Sosig542/live-wire-downloads",
+      "file": "LiveWire-{version}.zip",
+      "program": "LiveWire.exe",
+      "cover": "https://raw.githubusercontent.com/Sosig542/live-wire-downloads/main/cover.jpg",
+      "about": [
+        "The power is out. Current only runs through robots who hold hands, from the battery to the contact that opens the door.",
+        "Your two mouse buttons are your two hands. Hang from a friend, swing the last one over the gap, and pull everybody up.",
+        "Every room is built for how many of you there are, and everybody is needed.",
+        "An old machine waits at the end of every chapter. Dodge it until it rests, then make the chain and blow its fuses."
+      ],
+      "facts": [
+        ["How much", "25 rooms in 5 chapters, with 5 bosses"],
+        ["Friends or enemies?", "Everybody together"],
+        ["Alone?", "You steer the whole crew"],
+        ["Stopping early", "It remembers your room"],
+        ["You play with", "Keyboard and mouse, or a controller"]
+      ],
+      "shots": [
+        "https://raw.githubusercontent.com/Sosig542/live-wire-downloads/main/media/1.jpg",
+        "https://raw.githubusercontent.com/Sosig542/live-wire-downloads/main/media/2.jpg",
+        "https://raw.githubusercontent.com/Sosig542/live-wire-downloads/main/media/3.jpg"
+      ]
     }
   ]
 }
